@@ -1,0 +1,9 @@
+node_modules/
+build/
+.next/
+.env
+data/messages.json
+venv/
+__pycache__/
+*.pkl
+task-def.local.json
